@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 640 340" fill="none" stroke="#ebcc94" stroke-linejoin="round" stroke-linecap="round">
+ <defs>
+  <pattern id="shade" width="5" height="5" patternUnits="userSpaceOnUse">
+   <path d="M0 5 5 0" opacity=".52" stroke-width=".8"/>
+  </pattern>
+  <pattern id="teeth" width="11" height="10" patternUnits="userSpaceOnUse">
+   <path d="M1 0v7h5V0" stroke-width=".85"/>
+  </pattern>
+  <g id="column">
+   <path d="M-31 0h62v6h-62zM-28 6v4h56V6m-50 7h44M-19 25h38v5h-38zm2 5-4 160h42L17 30" stroke-width="1.45"/>
+   <path d="M-25 10a8 8 0 1 0 9 10c1-5-6-8-9-5s1 7 3 4m47-9a8 8 0 1 1-9 10c-1-5 6-8 9-5s-1 7-3 4M-16 20h32m-32 2h32"/>
+   <path d="M-17 30h34l4 160H-7v-2l19-150h-29Z" fill="url(#shade)" stroke="none" opacity=".8"/>
+   <path d="M-14 34l-3 150m8-150-2 150m7-150-1 150m7-150 1 150m5-150 2 150m3-150 3 150" stroke-width=".95"/>
+  </g>
+ </defs>
+ <g opacity=".54">
+  <circle cx="320" cy="248" r="248" stroke-width=".85"/>
+  <circle cx="320" cy="248" r="228" stroke-width=".8"/>
+  <circle cx="320" cy="248" r="237" stroke-width="4" stroke-dasharray=".2 6" stroke-linecap="butt"/>
+  <path d="M320 7v45M290 30h60M66 233H6m628 0h-60"/>
+ </g>
+ <path d="M320 12l4 14 12 4-12 3-4 14-4-14-12-3 12-4zM93 89l3 9 9 3-9 2-3 10-3-10-9-2 9-3zm454 0 3 9 9 3-9 2-3 10-3-10-9-2 9-3z" fill="#ecc88e" stroke="none"/>
+ <path d="M31 151 320 54l289 97-4 8H35z" fill="#0c3c35" stroke-width="1.8"/>
+ <path d="M41 154 320 61l279 93H41zm26-5h506L320 68Z" fill="url(#shade)"/>
+ <path d="M96 144h448L320 74Zm56-7 125-40m211 40L363 97" opacity=".8"/>
+ <g stroke-width="1.75">
+  <path d="M320 88v42m-11 0h22m-28 5h34m-49-39c9 0 12-9 24-4q8 4 16 0c12-5 15 4 24 4M298 94l-12 24h24zm44 0-12 24h24z"/>
+  <path d="M286 118q12 13 24 0zm44 0q12 13 24 0z" fill="#eaca91"/>
+ </g>
+ <path d="M44 159h552v8H44z" fill="url(#teeth)"/>
+ <path d="M49 167h542v6H49zm6 6h530v16H55zm-5 16h540v5H50z" fill="#0b382f" stroke-width="1.2"/>
+ <path d="M58 177h524v9H58z" fill="url(#shade)" stroke-width=".55"/>
+ <g transform="translate(0 194)">
+  <use xlink:href="#column" x="85"/><use xlink:href="#column" x="179"/>
+  <use xlink:href="#column" x="273"/><use xlink:href="#column" x="367"/>
+  <use xlink:href="#column" x="461"/><use xlink:href="#column" x="555"/>
+ </g>
+</svg>
